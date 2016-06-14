@@ -18,9 +18,11 @@ Fri 15.Jul
 * design: testing round 1 w/3 experts
 
 Fri 22.Jul
+* design: Patient View Progression Designs v01
 
 Fri 29.Jul
 * design: testing round 2 w/3 experts
+* design: Clinician View Progression Designs v01
 
 Fri 5.Aug
 
