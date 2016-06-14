@@ -1,7 +1,7 @@
 
 Fri 17.Jun
 * design: patient + clinician workflow w/example screens (v2)
-* panel of potential apostles
+* design: panel of potential apostles
 
 Fri 24.Jun
 * design: Emergency SHR View v01 Prototype
