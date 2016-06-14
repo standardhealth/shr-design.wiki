@@ -1,0 +1,33 @@
+
+Fri 17.Jun
+* design: patient + clinician workflow w/example screens (v2)
+* panel of potential apostles
+
+Fri 24.Jun
+* design: Emergency SHR View v01 Prototype
+* design: HDI + SHR logos v2
+
+Fri 1.Jul
+* design: Full SHR Patient View v01 Prototype
+* design: Feedback protocol, schedule 3 testing sessions
+
+Fri 8.Jul
+* design: Full SHR Clinician View v01 Prototype
+
+Fri 15.Jul
+* design: testing round 1 w/3 experts
+
+Fri 22.Jul
+
+Fri 29.Jul
+* design: testing round 2 w/3 experts
+
+Fri 5.Aug
+
+Fri 12.Aug
+* design: testing round 3 w/3 experts
+
+Fri 19.Aug
+
+Fri 26.Aug
+* design: testing round 4 w/3 experts
