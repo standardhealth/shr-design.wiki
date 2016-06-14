@@ -1,6 +1,6 @@
 
 Fri 17.Jun
-* design: patient + clinician workflow w/example screens (v2)
+* design: new concept design for clinician workflow w/example screens of no data, little data, lotsa data
 * design: panel of potential apostles
 
 Fri 24.Jun
