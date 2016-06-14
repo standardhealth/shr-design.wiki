@@ -4,11 +4,11 @@ Fri 17.Jun
 * design: panel of potential apostles
 
 Fri 24.Jun
-* design: Emergency SHR View v01 Prototype
+* design: new concept design for patient workflow w/example screens of no data, little data, lotsa data
 * design: HDI + SHR logos v2
 
 Fri 1.Jul
-* design: Full SHR Patient View v01 Prototype
+* design: Emergency SHR View v01 Prototype
 * design: Feedback protocol, schedule 3 testing sessions
 
 Fri 8.Jul
@@ -16,6 +16,7 @@ Fri 8.Jul
 
 Fri 15.Jul
 * design: testing round 1 w/3 experts
+* design: Full SHR Patient View v01 Prototype
 
 Fri 22.Jul
 * design: Patient View Progression Designs v01
