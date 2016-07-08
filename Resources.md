@@ -1,10 +1,21 @@
-## Emails
-Project related emails: shr-project-list@lists.mitre.org
-SHR development specific emails: standard-health-record-10x-list@lists.mitre.org
+## Communications
+* Project related emails: shr-project-list@lists.mitre.org
+* SHR development specific emails: standard-health-record-10x-list@lists.mitre.org
+* Slack: https://hdi10x.slack.com/
 
 ## Source Code
-Standard Health Record: https://github.com/standardhealth
-Synthea: https://github.com/synthetichealth/synthea
-Synthetic Mass: https://github.com/synthetichealth/masschallenge
+* Standard Health Record: https://github.com/standardhealth
+* Synthea: https://github.com/synthetichealth/synthea
+* Synthetic Mass: https://github.com/synthetichealth/masschallenge
 
+## Project Tasks
+* Trello: https://trello.com/b/NBuQx1H1/shr-project
 
+## Documents
+* Sharepoint: https://communityshare.mitre.org/sites/HDI-10X/Lists/SharedDocuments/
+
+## Public Sites
+* SHR Website: http://standardhealthrecord.org/
+
+## Publications
+* SHR Spec: TBD
