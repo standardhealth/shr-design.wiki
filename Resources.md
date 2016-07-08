@@ -10,7 +10,7 @@
 
 ## Project Tasks
 * Trello: https://trello.com/b/NBuQx1H1/shr-project
-* SHR: [foo]
+* SHR: [SHR Tasks](https://github.com/standardhealth/shr/wiki/Schedule,-Tasks)
 
 ## Documents
 * Sharepoint: https://communityshare.mitre.org/sites/HDI-10X/Lists/SharedDocuments/
