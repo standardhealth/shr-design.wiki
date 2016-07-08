@@ -10,6 +10,7 @@
 
 ## Project Tasks
 * Trello: https://trello.com/b/NBuQx1H1/shr-project
+* SHR: [foo]
 
 ## Documents
 * Sharepoint: https://communityshare.mitre.org/sites/HDI-10X/Lists/SharedDocuments/
