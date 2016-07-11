@@ -6,7 +6,7 @@
 ## Source Code
 * Standard Health Record: https://github.com/standardhealth
 * Synthea: https://github.com/synthetichealth/synthea
-* Synthetic Mass: https://github.com/synthetichealth/masschallenge
+* Synthetic Mass: https://github.com/synthetichealth/syntheticmass
 
 ## Project Tasks
 * Trello: https://trello.com/b/NBuQx1H1/shr-project
