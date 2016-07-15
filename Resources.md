@@ -2,7 +2,7 @@
 * Forthcoming
 
 ## Blue Ribbon Panel
-* Forthcoming
+* https://docs.google.com/document/d/1hL012EfClkcPrkhOvcS33hhk0uQgJ0pIVXkJpIUREbo/edit?usp=sharing
 
 ## Communications
 * Project related emails: shr-project-list@lists.mitre.org
