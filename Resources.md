@@ -2,7 +2,7 @@
 * Forthcoming
 
 ## Blue Ribbon Panel
-* https://docs.google.com/document/d/1hL012EfClkcPrkhOvcS33hhk0uQgJ0pIVXkJpIUREbo/edit?usp=sharing
+* Draft Charter July 15, 2016: https://docs.google.com/document/d/1hL012EfClkcPrkhOvcS33hhk0uQgJ0pIVXkJpIUREbo/edit?usp=sharing
 
 ## Communications
 * Project related emails: shr-project-list@lists.mitre.org
