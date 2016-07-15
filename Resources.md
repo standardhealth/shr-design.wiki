@@ -1,6 +1,9 @@
 ## SHR Key Milestones
 * Forthcoming
 
+## Blue Ribbon Panel
+* Forthcoming
+
 ## Communications
 * Project related emails: shr-project-list@lists.mitre.org
 * SHR development specific emails: standard-health-record-10x-list@lists.mitre.org
